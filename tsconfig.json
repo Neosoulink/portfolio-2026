@@ -1,8 +1,12 @@
 {
-	"extends": "@quick-threejs/config/typescript",
+	"files": [],
+	"references": [
+		{ "path": "./tsconfig.app.json" },
+		{ "path": "./tsconfig.node.json" }
+	],
 	"compilerOptions": {
-		"noEmit": true,
-		"moduleResolution": "bundler"
-	},
-	"include": ["src"]
+		"paths": {
+			"@/*": ["./src/*"]
+		}
+	}
 }

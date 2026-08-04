@@ -7,18 +7,18 @@ export default defineConfig({
 	build: {
 		rollupOptions: {
 			input: {
-				worker: "src/main.worker.ts",
-				index: "index.html"
+				app: "src/core/app.ts",
+				index: "index.html",
 			},
 			output: {
-				entryFileNames: "[name].js"
-			}
-		}
+				entryFileNames: "[name].js",
+			},
+		},
 	},
 
 	resolve: {
 		alias: {
-			"@": resolve(__dirname, "src/")
-		}
-	}
+			"@": resolve(__dirname, "src/"),
+		},
+	},
 });

@@ -1,0 +1,22 @@
+{
+	"extends": "@quick-threejs/config/typescript",
+	"compilerOptions": {
+		"moduleResolution": "bundler",
+
+		"forceConsistentCasingInFileNames": false,
+		"emitDecoratorMetadata": true,
+		"experimentalDecorators": true,
+		"resolveJsonModule": true,
+
+		"noFallthroughCasesInSwitch": false,
+		"noUnusedParameters": false,
+		"noUnusedLocals": false,
+		"target": "ES2022",
+		"lib": ["ES2023"],
+		"module": "ESNext",
+
+		"noEmit": true
+	},
+	"include": ["vite.config.mts"],
+	"exclude": ["node_modules"]
+}

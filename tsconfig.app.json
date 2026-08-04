@@ -1,0 +1,22 @@
+{
+	"extends": "@quick-threejs/config/typescript",
+	"compilerOptions": {
+		"moduleResolution": "bundler",
+
+		"useDefineForClassFields": true,
+		"experimentalDecorators": true,
+		"emitDecoratorMetadata": true,
+		"skipLibCheck": true,
+
+		"noUnusedLocals": false,
+		"noUnusedParameters": false,
+
+		"allowImportingTsExtensions": true,
+		"noEmit": true,
+
+		"paths": {
+			"@/*": ["./src/*"]
+		}
+	},
+	"include": ["src"]
+}

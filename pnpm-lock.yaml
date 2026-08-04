@@ -8,18 +8,33 @@ importers:
 
   .:
     dependencies:
+      '@dimforge/rapier3d-compat':
+        specifier: ^0.19.3
+        version: 0.19.3
+      '@nmnsl/three-rapier.js':
+        specifier: ../@nsl-rapier.js
+        version: link:../@nsl-rapier.js
       '@quick-threejs/reactive':
-        specifier: ^0.1.50
-        version: 0.1.50(three@0.184.0)(vite@8.0.13)
+        specifier: ^0.1.52
+        version: 0.1.52(three@0.184.0)(vite@8.0.13(@types/node@25.9.1))
       '@quick-threejs/utils':
         specifier: ^0.1.21
         version: 0.1.21(three@0.184.0)
+      rxjs:
+        specifier: ^7.8.2
+        version: 7.8.2
       stats.js:
         specifier: ^0.17.0
         version: 0.17.0
       three:
         specifier: ^0.184.0
         version: 0.184.0
+      tsyringe:
+        specifier: ^4.10.0
+        version: 4.10.0
+      tweakpane:
+        specifier: ^4.0.5
+        version: 4.0.5
       url:
         specifier: ^0.11.4
         version: 0.11.4
@@ -27,6 +42,12 @@ importers:
       '@quick-threejs/config':
         specifier: ^0.1.14
         version: 0.1.14
+      '@tweakpane/core':
+        specifier: ^2.0.5
+        version: 2.0.5
+      '@types/node':
+        specifier: ^25.9.1
+        version: 25.9.1
       '@types/three':
         specifier: ^0.184.1
         version: 0.184.1
@@ -35,7 +56,7 @@ importers:
         version: 6.0.3
       vite:
         specifier: ^8.0.12
-        version: 8.0.13
+        version: 8.0.13(@types/node@25.9.1)
 
 packages:
 
@@ -45,6 +66,9 @@ packages:
 
   '@dimforge/rapier3d-compat@0.12.0':
     resolution: {integrity: sha512-uekIGetywIgopfD97oDL5PfeezkFpNhwlzlaEYNOA0N6ghdsOvh/HYjSMek5Q2O1PYvRSDFcqFVJl4r4ZBwOow==}
+
+  '@dimforge/rapier3d-compat@0.19.3':
+    resolution: {integrity: sha512-mMVdSj1PRTT108s9Swbu2GQOmHbn8kbJANRV5xfczL3s0T4vkgZAuoMRgvBzQcHanpKusbC0ZJj6z3mC3aj3vg==}
 
   '@emnapi/core@1.10.0':
     resolution: {integrity: sha512-yq6OkJ4p82CAfPl0u9mQebQHKPJkY7WrIuk205cTYnYe+k2Z8YBh11FrbRG/H6ihirqcacOgl2BIO8oyMQLeXw==}
@@ -67,8 +91,8 @@ packages:
   '@quick-threejs/config@0.1.14':
     resolution: {integrity: sha512-xx4Bwtubf+KjfO8tIVvXObIrdWnDz6D5J+ckkUgi/VFsKF3TiAAdgQ5vLbVPAQkfBU6J1lJwkWYEGE5bs0MW0Q==}
 
-  '@quick-threejs/reactive@0.1.50':
-    resolution: {integrity: sha512-+Frt2IOyQTw9hFdy+S2Ul2i37nHPcvOJv0157K2OBMoJWZayMK+iRyEvMxMGowIAqgMV0B54RUPmm3gj0sn6fA==}
+  '@quick-threejs/reactive@0.1.52':
+    resolution: {integrity: sha512-otDPMzWbhx58mPug39ebPW9JvZQg+17CJY/gbMiZ0awgW4AmRX8PtyY2nyjGcH8Kafh2pgkPPbdw8564fS4hMw==}
     peerDependencies:
       three: ^0.184.0
 
@@ -179,11 +203,17 @@ packages:
     resolution: {integrity: sha512-iKnFXr7NkdZAIHiIWE+BX5ULi/ucVFYWD6TbAV+rZctiRTY2PL6tsIKhoIOaoskiWAkgu+VsbXgUVDNLHf+InQ==}
     engines: {node: '>= 8.0.0'}
 
+  '@tweakpane/core@2.0.5':
+    resolution: {integrity: sha512-punBgD5rKCF5vcNo6BsSOXiDR/NSs9VM7SG65QSLJIxfRaGgj54ree9zQW6bO3pNFf3AogiGgaNODUVQRk9YqQ==}
+
   '@tweenjs/tween.js@23.1.3':
     resolution: {integrity: sha512-vJmvvwFxYuGnF2axRtPYocag6Clbb5YS7kLL+SO/TeVFzHqDIWrNKYtcsPMibjDx9O+bu+psAy9NKfWklassUA==}
 
   '@tybys/wasm-util@0.10.2':
     resolution: {integrity: sha512-RoBvJ2X0wuKlWFIjrwffGw1IqZHKQqzIchKaadZZfnNpsAYp2mM0h36JtPCjNDAHGgYez/15uMBpfGwchhiMgg==}
+
+  '@types/node@25.9.1':
+    resolution: {integrity: sha512-xfrlY7UD5rMJk3ZVJP8BNzS28J36YJg+xp+LPXV1TdWxr8uMH5A860QNxYDGQe/ylDSgjxE52Q9VnO7p75tJxg==}
 
   '@types/stats.js@0.17.4':
     resolution: {integrity: sha512-jIBvWWShCvlBqBNIZt0KAshWpvSjhkwkEu4ZUcASoAvhmrgAUI2t1dXrjSL4xXVLB4FznPrIsX3nKXFl/Dt4vA==}
@@ -649,8 +679,18 @@ packages:
     resolution: {integrity: sha512-pn99VhoACYR8nFHhxqix+uvsbXineAasWm5ojXoN8xEwK5Kd3/TrhNn1wByuD52UxWRLy8pu+kRMniEi6Eq9Zg==}
     engines: {node: '>=12.0.0'}
 
+  tslib@1.14.1:
+    resolution: {integrity: sha512-Xni35NKzjgMrwevysHTCArtLDpPvye8zV/0E4EyYn43P7/7qvQwPh9BGkHewbMulVntbigmcT7rdX3BNo9wRJg==}
+
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
+
+  tsyringe@4.10.0:
+    resolution: {integrity: sha512-axr3IdNuVIxnaK5XGEUFTu3YmAQ6lllgrvqfEoR16g/HGnYY/6We4oWENtAnzK6/LpJ2ur9PAb80RBt7/U4ugw==}
+    engines: {node: '>= 6.0.0'}
+
+  tweakpane@4.0.5:
+    resolution: {integrity: sha512-rxEXdSI+ArlG1RyO6FghC4ZUX8JkEfz8F3v1JuteXSV0pEtHJzyo07fcDG+NsJfN5L39kSbCYbB9cBGHyuI/tQ==}
 
   typedarray@0.0.6:
     resolution: {integrity: sha512-/aCDEGatGvZ2BIk+HmLf4ifCJFwvKFNb9/JeZPMulfgFracn9QFcAf5GO8B/mweUjSoblS5In0cWhqpfs/5PQA==}
@@ -659,6 +699,9 @@ packages:
     resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
     engines: {node: '>=14.17'}
     hasBin: true
+
+  undici-types@7.24.6:
+    resolution: {integrity: sha512-WRNW+sJgj5OBN4/0JpHFqtqzhpbnV0GuB+OozA9gCL7a993SmU+1JBZCzLNxYsbMfIeDL+lTsphD5jN5N+n0zg==}
 
   url@0.11.4:
     resolution: {integrity: sha512-oCwdVC7mTuWiPyjLUz/COz5TLk6wgp0RCsN+wHZ2Ekneac9w8uuV0njcbbie2ME+Vs+d6duwmYuR3HgQXs1fOg==}
@@ -734,6 +777,8 @@ snapshots:
 
   '@dimforge/rapier3d-compat@0.12.0': {}
 
+  '@dimforge/rapier3d-compat@0.19.3': {}
+
   '@emnapi/core@1.10.0':
     dependencies:
       '@emnapi/wasi-threads': 1.2.1
@@ -761,14 +806,14 @@ snapshots:
 
   '@quick-threejs/config@0.1.14': {}
 
-  '@quick-threejs/reactive@0.1.50(three@0.184.0)(vite@8.0.13)':
+  '@quick-threejs/reactive@0.1.52(three@0.184.0)(vite@8.0.13(@types/node@25.9.1))':
     dependencies:
       '@quick-threejs/utils': 0.1.21(three@0.184.0)
       '@quick-threejs/worker': 0.1.20(threads@1.7.0)(three@0.184.0)
       rxjs: 7.8.2
       threads: 1.7.0
       three: 0.184.0
-      vite-plugin-glslify: 2.3.0(vite@8.0.13)
+      vite-plugin-glslify: 2.3.0(vite@8.0.13(@types/node@25.9.1))
     transitivePeerDependencies:
       - supports-color
       - vite
@@ -839,12 +884,18 @@ snapshots:
       estree-walker: 2.0.2
       picomatch: 2.3.2
 
+  '@tweakpane/core@2.0.5': {}
+
   '@tweenjs/tween.js@23.1.3': {}
 
   '@tybys/wasm-util@0.10.2':
     dependencies:
       tslib: 2.8.1
     optional: true
+
+  '@types/node@25.9.1':
+    dependencies:
+      undici-types: 7.24.6
 
   '@types/stats.js@0.17.4': {}
 
@@ -1336,11 +1387,21 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.4)
       picomatch: 4.0.4
 
+  tslib@1.14.1: {}
+
   tslib@2.8.1: {}
+
+  tsyringe@4.10.0:
+    dependencies:
+      tslib: 1.14.1
+
+  tweakpane@4.0.5: {}
 
   typedarray@0.0.6: {}
 
   typescript@6.0.3: {}
+
+  undici-types@7.24.6: {}
 
   url@0.11.4:
     dependencies:
@@ -1349,16 +1410,16 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite-plugin-glslify@2.3.0(vite@8.0.13):
+  vite-plugin-glslify@2.3.0(vite@8.0.13(@types/node@25.9.1)):
     dependencies:
       '@rollup/pluginutils': 4.2.1
       astring: 1.9.0
       estree-walker: 2.0.2
       glslify: 7.1.1
       magic-string: 0.25.9
-      vite: 8.0.13
+      vite: 8.0.13(@types/node@25.9.1)
 
-  vite@8.0.13:
+  vite@8.0.13(@types/node@25.9.1):
     dependencies:
       lightningcss: 1.32.0
       picomatch: 4.0.4
@@ -1366,6 +1427,7 @@ snapshots:
       rolldown: 1.0.1
       tinyglobby: 0.2.16
     optionalDependencies:
+      '@types/node': 25.9.1
       fsevents: 2.3.3
 
   wrappy@1.0.2: {}
